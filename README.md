@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/DeenahSheikh/DSA-/tree/master/2810-faulty-keyboard) |
 | [3019-number-of-changing-keys](https://github.com/DeenahSheikh/DSA-/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/DeenahSheikh/DSA-/tree/master/3110-score-of-a-string) |
+| [3280-convert-date-to-binary](https://github.com/DeenahSheikh/DSA-/tree/master/3280-convert-date-to-binary) |
 | [3340-check-balanced-string](https://github.com/DeenahSheikh/DSA-/tree/master/3340-check-balanced-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/DeenahSheikh/DSA-/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/DeenahSheikh/DSA-/tree/master/3498-reverse-degree-of-a-string) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/DeenahSheikh/DSA-/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/DeenahSheikh/DSA-/tree/master/2769-find-the-maximum-achievable-number) |
 | [3099-harshad-number](https://github.com/DeenahSheikh/DSA-/tree/master/3099-harshad-number) |
+| [3280-convert-date-to-binary](https://github.com/DeenahSheikh/DSA-/tree/master/3280-convert-date-to-binary) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/DeenahSheikh/DSA-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/DeenahSheikh/DSA-/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/DeenahSheikh/DSA-/tree/master/3411-maximum-subarray-with-equal-products) |
