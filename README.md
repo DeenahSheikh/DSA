@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/DeenahSheikh/DSA-/tree/master/2810-faulty-keyboard) |
 | [3019-number-of-changing-keys](https://github.com/DeenahSheikh/DSA-/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/DeenahSheikh/DSA-/tree/master/3110-score-of-a-string) |
+| [3136-valid-word](https://github.com/DeenahSheikh/DSA-/tree/master/3136-valid-word) |
 | [3146-permutation-difference-between-two-strings](https://github.com/DeenahSheikh/DSA-/tree/master/3146-permutation-difference-between-two-strings) |
 | [3280-convert-date-to-binary](https://github.com/DeenahSheikh/DSA-/tree/master/3280-convert-date-to-binary) |
 | [3340-check-balanced-string](https://github.com/DeenahSheikh/DSA-/tree/master/3340-check-balanced-string) |
